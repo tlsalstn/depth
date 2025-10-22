@@ -1,0 +1,27 @@
+{
+  "name": "depth",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "repository": "https://github.com/tlsalstn/depth.git",
+  "author": "tlsalstn <gaga1421@naver.com>",
+  "license": "MIT",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite dev",
+    "preview": "vite preview",
+    "lint": "oxlint"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-auto": "7.0.0",
+    "@sveltejs/kit": "2.47.2",
+    "@sveltejs/vite-plugin-svelte": "6.2.1",
+    "@types/node": "24.9.1",
+    "jsdom": "27.0.1",
+    "oxlint": "1.23.0",
+    "svelte": "5.41.1",
+    "typescript": "5.9.3",
+    "vite": "7.1.11",
+    "vitest": "3.2.4"
+  }
+}

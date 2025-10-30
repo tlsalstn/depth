@@ -6,5 +6,5 @@
 </script>
 
 <main>
-	{@render children()}
+  {@render children()}
 </main>

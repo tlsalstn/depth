@@ -1,0 +1,1 @@
+export {default as HotTopicSlide} from './index.svelte';

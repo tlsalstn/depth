@@ -1,0 +1,1 @@
+export { default as EconomySection } from './index.svelte';

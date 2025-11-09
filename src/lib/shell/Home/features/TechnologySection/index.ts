@@ -1,0 +1,1 @@
+export { default as TechnologySection } from './index.svelte';

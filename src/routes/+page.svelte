@@ -1,3 +1,7 @@
+<script>
+  import { Home } from "../lib/shell/Home"
+</script>
+
 <svelte:head>
 	<title>Depth</title>
 	<meta name="description" content="This is a dogged magazine">
@@ -8,6 +12,4 @@
   <meta property="og:locale" content="ko_KR">
 </svelte:head>
 
-<div>
-  <h1>Depth: Dogged Magazine</h1>
-</div>
+<Home />

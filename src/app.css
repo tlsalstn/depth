@@ -20,3 +20,16 @@ html {
 a, img {
   display: block;
 }
+
+/**
+ * Read more: https://www.w3.org/WAI/WCAG22/quickref/#headings-and-labels
+ * Summary: "키보드로 조작 가능한 모든 사용자 인터페이스는 키보드 초점 표시(Focus Indicator)가 보이는 작동 모드를 가져야 한다."
+ */
+a, input, button, textarea {
+  outline: 2px dashed transparent;
+  outline-offset: 2px;
+  transition: outline-color 0.2s ease;
+  &:focus-visible {
+    outline-color: black;
+  }
+}
